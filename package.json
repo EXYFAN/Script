@@ -1,0 +1,18 @@
+{
+  "name": "liunian-liuyue-generators",
+  "version": "1.0.0",
+  "description": "Utilities to generate LiuNian (annual) and LiuYue (monthly) pillars linked to DaYun cycles.",
+  "main": "src/pillars.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "liunian",
+    "liuyue",
+    "dayun",
+    "bazi",
+    "pillars"
+  ],
+  "author": "",
+  "license": "MIT"
+}
