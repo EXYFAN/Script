@@ -1,0 +1,49 @@
+[tool.poetry]
+name = "bazi"
+version = "0.1.0"
+description = "面向八字命理工具的命令行原型"
+authors = ["Bazi Team <dev@bazi.local>"]
+license = "MIT"
+readme = "README.md"
+packages = [{ include = "bazi" }]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+
+[tool.poetry.group.dev.dependencies]
+black = "^24.8.0"
+ruff = "^0.5.6"
+mypy = "^1.10.0"
+pytest = "^8.2.0"
+
+[tool.poetry.scripts]
+bazi-cli = "bazi.cli:main"
+
+[tool.black]
+line-length = 88
+target-version = ["py311"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+exclude = [".git", ".mypy_cache", ".ruff_cache", ".venv"]
+
+[tool.ruff.lint]
+select = ["E", "F", "B", "I"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+show_error_codes = true
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
+
+[build-system]
+requires = ["poetry-core>=1.8.0"]
+build-backend = "poetry.core.masonry.api"
