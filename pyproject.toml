@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "calendar-adapter"
+version = "0.1.0"
+description = "Calendar adapter that derives BaZi pillars using lunar-python."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "cto.new", email = "engineering@cto.new" }]
+dependencies = [
+    "lunar-python>=1.4,<2.0",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
