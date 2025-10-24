@@ -1,0 +1,16 @@
+{
+  "name": "dayun-calculator",
+  "version": "1.0.0",
+  "description": "DaYun computation module with gender and solar term aware sequencing.",
+  "main": "src/dayun.js",
+  "scripts": {
+    "test": "node test/dayun.test.js"
+  },
+  "keywords": [
+    "dayun",
+    "bazi",
+    "astrology"
+  ],
+  "author": "",
+  "license": "MIT"
+}
